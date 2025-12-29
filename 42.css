@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: red;
+  margin: 2rem auto;
+  animation:
+    pulse 3s infinite,
+    rotate 8s infinite linear,
+    changeColor 6s infinite alternate;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes changeColor {
+  0% { background: red; }
+  25% { background: blue; }
+  50% { background: green; }
+  75% { background: orange; }
+  100% { background: purple; }
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 220px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  background: #fff;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin: 0.8rem 0 0.4rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.price {
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 0.6rem 0;
+}
+
+
+.btn {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background: #0d47a1;
+  transform: scale(1.05);
+}
